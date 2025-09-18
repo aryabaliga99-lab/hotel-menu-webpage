@@ -1,0 +1,28 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#7C2D12"/>
+    </linearGradient>
+    <style>
+      .bg { fill: none; }
+      .wordmark { font-family: 'Georgia', 'Times New Roman', serif; font-weight: 700; font-size: 72px; fill: url(#g); }
+      .sub { font-family: 'Arial', sans-serif; font-size: 18px; fill: #6b4a3a; opacity: 0.9; }
+      .circle { fill: #FFF6EB; stroke: #F0C38A; stroke-width: 3; }
+    </style>
+  </defs>
+
+  <!-- cozy circular badge at left -->
+  <g transform="translate(60,100)">
+    <circle class="circle" cx="0" cy="0" r="54" />
+    <path d="M -18 -6 q 18 -28 36 0" stroke="#7C2D12" stroke-width="3" fill="none" stroke-linecap="round" />
+    <path d="M -10 10 q 10 -18 20 0" stroke="#7C2D12" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.9" />
+  </g>
+
+  <!-- main text -->
+  <text class="wordmark" x="150" y="82">Can Cafe</text>
+
+  <!-- small tagline line (optional subtle) -->
+  <text class="sub" x="150" y="115"> </text>
+</svg>
